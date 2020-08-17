@@ -1,0 +1,92 @@
+{
+	"title": "Minimal Registry Person Schema from Internet2 T&I",
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "Minimal Registry Person Schema from Internet2 T&I (2020-08-17)",
+	"type": "object",
+
+	"properties": {
+
+		"name": {
+			"type": "object",
+			"properties": {
+				"family": {
+					"type": "string"
+				},
+				"given": {
+					"type": "string"
+				},
+				"middle": {
+					"type": "string"
+				},
+				"type": {
+					"type": "string"
+				}
+			}
+		},
+
+		"identifier": {
+			"type": "array",
+			"items": {
+				"type": "object",
+				"properties": {
+					"value": {
+						"type": "string"
+					},
+					"type": {
+						"type": "string"
+					},
+					"description": {
+						"type": "string"
+					}
+				}
+			}
+		},
+
+		"dateOfBirth": {
+			"type": "string",
+			"description": "Date of birth, string representtion of dateOfBirth in Core Attribute Specification"
+		},
+
+		"email": {
+			"type": "array",
+			"items": {
+				"type": "object",
+				"properties": {
+					"address": {
+						"type": "string"
+					},
+					"type": {
+						"type": "string"
+					},
+					"verified": {
+						"type": "string"
+					  }
+				  }
+        }
+			},
+
+			"telephoneNumber": {
+				"type": "array",
+				"description": "same as telephoneNumber in Core Attribute Specification",
+				"items": {
+					"type": "object",
+					"properties": {
+						"number": {
+							"type": "string"
+						},
+						"type": {
+							"type": "string"
+						},
+						"verified": {
+							"type": "string"
+						}
+					}
+				}
+			},
+
+			"personalPronoun": {
+				"type": "string",
+				"description": "Preferred personal pronoun"
+			}
+		}
+}
