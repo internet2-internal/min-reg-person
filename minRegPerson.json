@@ -44,7 +44,7 @@
 
 		"dateOfBirth": {
 			"type": "string",
-			"description": "Date of birth, string representation of dateOfBirth in TAP Core Schema Date in ISO 8601 (YYYY-MM-DD),
+			"description": "Date of birth, string representation of dateOfBirth in TAP Core Schema Date in ISO 8601 (YYYY-MM-DD)",
 
 		"email": {
 			"type": "array",
