@@ -1,0 +1,21 @@
+name:
+  family: smith
+  given: john
+  type: preferred
+identifiers:
+  - value: jsmith01
+    type: login
+  - value: rddd
+    type: iam
+dateOfBirth: 1997-05-14
+email: 
+  - address: johns@gmail.com
+    type: personal
+  - address: jsmith01@bark.edu
+    type: official
+telephoneNumber:
+  - number: +1 608 555 3542
+    type: mobile
+  - number +1 212 555 8701
+    type: summer
+personalPronoun: they/them/their
