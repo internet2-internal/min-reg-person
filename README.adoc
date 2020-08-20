@@ -1,3 +1,4 @@
 # min-reg-person
-llink:[TAP Minimal Registry Person JSON Schema Representation] +
-link:Example representation of a Minimal Registry Person in YAML format(minRegPersonInstance.yml)
+
+link:minRegPerson.json[TAP Minimal Registry Person JSON Schema Representation] +
+link:minRegPerson.json[Example representation of a Minimal Registry Person in YAML]
