@@ -1,4 +1,4 @@
-# min-reg-person
+# min-reg-person-
 
 link:minRegPerson.json[TAP Minimal Registry Person JSON Schema Representation] +
 link:minRegPersonInstance.json[Example representation of a Minimal Registry Person in JSON] +
